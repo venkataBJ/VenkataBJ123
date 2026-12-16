@@ -1,4 +1,4 @@
-Quantum CNN MATLAB Project (Educational)
+Quantum CNN MATLAB Project 
 
 This project demonstrates:
 1. Loading an image dataset.
